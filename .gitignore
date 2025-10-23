@@ -1,0 +1,54 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Output files
+output/videos/*.mp4
+output/audio/*.mp3
+output/audio/*.wav
+output/captions/*.srt
+output/temp/*
+
+# Keep directory structure but ignore contents
+!output/videos/.gitkeep
+!output/audio/.gitkeep
+!output/captions/.gitkeep
+!output/temp/.gitkeep
+
+# Downloaded stock footage cache
+assets/stock_cache/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,15 @@
+# Core dependencies
+elevenlabs==1.40.0
+openai==1.54.3
+requests==2.31.0
+python-dotenv==1.0.0
+
+# Video processing
+ffmpeg-python==0.2.0
+
+# Image processing
+Pillow==10.4.0
+
+# Utilities
+pydantic==2.9.2
+pydantic-settings==2.5.2

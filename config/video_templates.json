@@ -1,0 +1,121 @@
+{
+  "educational": {
+    "name": "Educational",
+    "description": "Informative videos that teach or explain concepts",
+    "default_duration": 60,
+    "pacing": "slow",
+    "music_genre": "calm_corporate",
+    "music_volume": 0.12,
+    "transition_type": "fade",
+    "voice_tone": "professional_male",
+    "caption_style": "standard",
+    "typical_structure": [
+      "Hook question or statement",
+      "Problem explanation",
+      "Solution overview",
+      "Call to action"
+    ]
+  },
+  "promotional": {
+    "name": "Promotional",
+    "description": "Sales-focused videos promoting offers or services",
+    "default_duration": 45,
+    "pacing": "fast",
+    "music_genre": "upbeat_corporate",
+    "music_volume": 0.18,
+    "transition_type": "dissolve",
+    "voice_tone": "friendly_female",
+    "caption_style": "bold",
+    "typical_structure": [
+      "Attention-grabbing offer",
+      "Benefits highlight",
+      "Urgency element",
+      "Strong call to action"
+    ]
+  },
+  "seasonal": {
+    "name": "Seasonal",
+    "description": "Timely videos related to seasons or holidays",
+    "default_duration": 45,
+    "pacing": "medium",
+    "music_genre": "cheerful",
+    "music_volume": 0.15,
+    "transition_type": "fade",
+    "voice_tone": "professional_female",
+    "caption_style": "standard",
+    "typical_structure": [
+      "Seasonal relevance",
+      "Preparation advice",
+      "Service offering",
+      "Timely call to action"
+    ]
+  },
+  "howto": {
+    "name": "How-To",
+    "description": "Step-by-step instructional videos",
+    "default_duration": 60,
+    "pacing": "medium",
+    "music_genre": "calm_corporate",
+    "music_volume": 0.10,
+    "transition_type": "slideright",
+    "voice_tone": "calm_male",
+    "caption_style": "standard",
+    "typical_structure": [
+      "Introduction to task",
+      "Step-by-step instructions",
+      "Important tips",
+      "Professional help offer"
+    ]
+  },
+  "faq": {
+    "name": "FAQ",
+    "description": "Videos answering common customer questions",
+    "default_duration": 45,
+    "pacing": "medium",
+    "music_genre": "light_corporate",
+    "music_volume": 0.12,
+    "transition_type": "fade",
+    "voice_tone": "professional_female",
+    "caption_style": "standard",
+    "typical_structure": [
+      "Question statement",
+      "Clear answer",
+      "Additional context",
+      "Further assistance offer"
+    ]
+  },
+  "testimonial": {
+    "name": "Testimonial",
+    "description": "Customer success stories and reviews",
+    "default_duration": 30,
+    "pacing": "slow",
+    "music_genre": "inspiring",
+    "music_volume": 0.14,
+    "transition_type": "fade",
+    "voice_tone": "friendly_female",
+    "caption_style": "standard",
+    "typical_structure": [
+      "Customer introduction",
+      "Problem they faced",
+      "Solution provided",
+      "Happy outcome"
+    ]
+  },
+  "emergency": {
+    "name": "Emergency Service",
+    "description": "Videos promoting 24/7 or emergency services",
+    "default_duration": 30,
+    "pacing": "fast",
+    "music_genre": "urgent",
+    "music_volume": 0.16,
+    "transition_type": "dissolve",
+    "voice_tone": "professional_male",
+    "caption_style": "bold",
+    "typical_structure": [
+      "Emergency scenario",
+      "Immediate availability",
+      "Quick response promise",
+      "Urgent call to action"
+    ]
+  }
+}
